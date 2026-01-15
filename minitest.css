@@ -1,0 +1,62 @@
+body{
+    background-color: #f1f5f9;
+}
+
+.header{
+    text-align: center;
+    background-color: #0ea5e9;
+    color:white;
+    border-radius: 0px 0px 20px 20px;
+    padding:15px;
+}
+
+.menu{
+    text-align: center;
+    background-color: #e0f2fe;
+    padding:15px;
+    border-radius: 10px;
+}
+
+.menu a{
+    color:#1b8bc9;
+    text-decoration: none;
+    border:1px solid #1b8bc9;
+    border-style:none;
+    border-radius: 10px;
+    transition:all 0.25s;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    background-color: #067eb6;
+    color:white;
+    transform:translateY(-3px);
+    padding:5px 10px;
+}
+
+.intro{
+    border:1px solid black;
+    border-radius: 10px;
+    border-style:none;
+    box-shadow: #ecfeff;
+    background-color: #e0f2fe;
+}
+
+.reputation{
+    border:1px solid black;
+    border-radius: 10px;
+    border-style:none;
+    background-color: #ecfeff;
+}
+
+.reputation li{
+    list-style: none;
+    padding:5px;
+}
+
+footer{
+    text-align: center;
+    background-color: #0f172a;
+    color:white;
+    border-radius: 20px 20px 0px 0px;
+}
